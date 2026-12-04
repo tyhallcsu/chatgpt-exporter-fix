@@ -104,8 +104,8 @@ devDependencies:
     specifier: ^9.1.7
     version: 9.1.7
   katex:
-    specifier: ^0.16.47
-    version: 0.16.47
+    specifier: ^0.18.2
+    version: 0.18.2
   lint-staged:
     specifier: ^17.5.1
     version: 17.5.1
@@ -4049,8 +4049,8 @@ packages:
       set-immediate-shim: 1.0.1
     dev: false
 
-  /katex@0.16.47:
-    resolution: {integrity: sha512-Eeo8Ys1doU1z+x8AZsPpQu+p/QcZBI5PeOo7QGQdy2x2m0MU/hYagBbGOmXwr5KVbEfVuWv9LpnQWeehogurjg==}
+  /katex@0.18.2:
+    resolution: {integrity: sha512-3snve4y0SXTMequLim1FMiPvLGElySam0blN5xQZBqEY3lOJz1TnuaaiugnBZBqHzlSAGmFTYL7MCQkORuLKCA==}
     hasBin: true
     dependencies:
       commander: 8.3.0
