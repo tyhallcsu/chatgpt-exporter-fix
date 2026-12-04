@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-28",
+  "updated": "2026-12-04",
   "phase": "synced-to-2.36.3",
   "product_delta_vs_released_upstream": "ZERO",
   "what_this_fork_is": "Desktop installers, QA/reference tooling, review-build tooling, and its own documentation and release policy for upstream's userscript. It carries no product changes.",
