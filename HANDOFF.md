@@ -8,6 +8,13 @@ changes.
 **Next action:** none required for the product. Watch upstream releases; when a
 newer userscript release lands, repeat the sync and cut the next `desktop-v*` tag.
 
+## 2026-12-04 reconcile refresh
+
+- `master` is at b66ca26. Since the 2026-09-28 sync to upstream v2.36.3 only dependency PRs landed: #18 patch/minor security bumps, #15 happy-dom 21.0.4, #16 katex 0.18.2; #17 (vite 8.3.3) was closed unmerged. The product delta stays zero only if `pnpm build` still reproduces `dist/chatgpt.user.js` with the SHA-256 recorded under Artifacts. That was not re-run in this docs-only refresh, so the hash and test counts below are as of 2026-09-28.
+- Open: issue #5 (compare local UI/theme repair with upstream 2.36.x). No open PRs. The `wip/launcher-placement-superseded` note below is unchanged.
+- Next: re-run the Reproduce steps after the dependency bumps, then watch upstream releases.
+
+
 ## Posture
 
 - Repository **public**.
