@@ -39,7 +39,7 @@
     "mdast-util-gfm": "^2.0.2",
     "mdast-util-to-hast": "^12.3.0",
     "mdast-util-to-markdown": "^1.5.0",
-    "micromark-extension-gfm": "^2.0.3",
+    "micromark-extension-gfm": "^3.0.0",
     "mitt": "^3.0.1",
     "preact": "^10.17.1",
     "react": "^18.3.1",
