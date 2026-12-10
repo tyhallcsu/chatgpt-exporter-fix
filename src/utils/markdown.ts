@@ -4,7 +4,7 @@ import { gfmFromMarkdown, gfmToMarkdown } from 'mdast-util-gfm'
 import { toHast } from 'mdast-util-to-hast'
 import { toMarkdown as tm } from 'mdast-util-to-markdown'
 import { gfm } from 'micromark-extension-gfm'
-import type { Content, Parent, Root } from 'mdast'
+import type { Parent, Root, RootContent } from 'mdast'
 import type { Node } from 'unist'
 
 // ref: https://github.com/rxliuli/mdbook/blob/master/libs/markdown-util
@@ -16,7 +16,7 @@ export function fromMarkdown(content: string): Root {
     })
 }
 
-export function toMarkdown(ast: Content | Root): string {
+export function toMarkdown(ast: RootContent | Root): string {
     return tm(ast, {
         bullet: '-',
         bulletOther: '*',
