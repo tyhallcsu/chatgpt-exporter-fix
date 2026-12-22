@@ -27,7 +27,7 @@ export const CheckBox: React.FC<CheckBoxProps> = ({
         setChecked(checked)
     }, [checked])
     return (
-        <label className={`ce-checkbox ${className ?? ''}`} disabled={disabled}>
+        <label className={`ce-checkbox ${className ?? ''}`} data-disabled={disabled || undefined}>
             <span className="ce-checkbox-icon">
                 <input
                     type="checkbox"
