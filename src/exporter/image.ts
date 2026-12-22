@@ -112,7 +112,11 @@ function inlineBlobImages(live: HTMLElement, snapshot: HTMLElement) {
 const growUserBubbles: SnapdomPlugin = {
     name: 'chatgpt-exporter-grow-user-bubbles',
     afterClone({ clone: root, nodeMap }) {
-        nodeMap?.forEach((source, clone) => {
+        // snapdom 3.x types nodeMap as `unknown`; at runtime it is still a
+        // Map from cloned node to its source node.
+        if (!(nodeMap instanceof Map)) return
+        const cloneToSource = nodeMap as Map<Node, Node>
+        cloneToSource.forEach((source, clone) => {
             if (!(source instanceof HTMLElement) || !(clone instanceof HTMLElement)) return
             if (!source.matches('.bg-user-message')) return
 
