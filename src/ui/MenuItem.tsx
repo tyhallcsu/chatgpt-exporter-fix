@@ -59,7 +59,6 @@ export const MenuItem: FC<MenuItemProps> = ({ text, successText, disabled = fals
             onClick={handleClick}
             onTouchStart={handleClick}
             onKeyDown={handleKeyDown}
-            disabled={disabled}
             aria-disabled={disabled || undefined}
             aria-busy={loading || undefined}
             aria-label={ariaLabel}

@@ -31,11 +31,11 @@ body[data-time-format="24"] span[data-time-format="24"] {
     transition: background-color 0.2s;
 }
 
-.ce-menu-item[disabled] {
+.ce-menu-item[aria-disabled="true"] {
     filter: brightness(0.5);
 }
 
-.ce-menu-item:not([disabled]):hover {
+.ce-menu-item:not([aria-disabled="true"]):hover {
     background-color: var(--ce-hover);
 }
 

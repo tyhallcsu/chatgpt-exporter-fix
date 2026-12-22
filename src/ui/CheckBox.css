@@ -9,11 +9,11 @@
     cursor: pointer;
 }
 
-.ce-checkbox[disabled] {
+.ce-checkbox[data-disabled] {
     opacity: 0.7;
 }
 
-.ce-checkbox[disabled] * {
+.ce-checkbox[data-disabled] * {
     cursor: not-allowed;
 }
 
