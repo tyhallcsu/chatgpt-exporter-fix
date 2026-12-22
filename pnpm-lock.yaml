@@ -39,8 +39,8 @@ dependencies:
     specifier: ^3.0.1
     version: 3.0.1
   preact:
-    specifier: ^10.17.1
-    version: 10.17.1
+    specifier: ^10.29.6
+    version: 10.29.6
   react:
     specifier: ^18.3.1
     version: 18.3.1
@@ -75,7 +75,7 @@ devDependencies:
     version: 2.0.2(@eslint-react/eslint-plugin@1.53.1)(@vue/compiler-sfc@3.5.48)(eslint-plugin-react-hooks@4.6.2)(eslint-plugin-react-refresh@0.5.8)(eslint@9.39.5)(typescript@5.9.3)(vitest@5.1.2)
   '@preact/preset-vite':
     specifier: ^2.10.6
-    version: 2.10.6(@babel/core@7.29.21)(preact@10.17.1)(vite@8.4.4)
+    version: 2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.4)
   '@types/katex':
     specifier: ^0.16.8
     version: 0.16.8
@@ -1206,7 +1206,7 @@ packages:
     engines: {node: ^14.18.0 || >=16.0.0}
     dev: true
 
-  /@preact/preset-vite@2.10.6(@babel/core@7.29.21)(preact@10.17.1)(vite@8.4.4):
+  /@preact/preset-vite@2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.4):
     resolution: {integrity: sha512-ZZ5RIT2ZVXg8UxRA8VZpoT8CdpDG7RFIqOT4bELqNBp85+HKvQBbgmh3gsoW1UOQXx26TLe+ZRNKI7q281Kckw==}
     peerDependencies:
       '@babel/core': 7.x
@@ -1215,7 +1215,7 @@ packages:
       '@babel/core': 7.29.21
       '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.21)
       '@babel/plugin-transform-react-jsx-development': 7.29.7(@babel/core@7.29.21)
-      '@prefresh/vite': 2.4.12(preact@10.17.1)(vite@8.4.4)
+      '@prefresh/vite': 2.4.12(preact@10.29.6)(vite@8.4.4)
       '@rollup/pluginutils': 5.4.0
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.29.21)
       debug: 4.4.3
@@ -1238,19 +1238,19 @@ packages:
       '@babel/core': 7.29.7
     dev: true
 
-  /@prefresh/core@1.5.2(preact@10.17.1):
+  /@prefresh/core@1.5.2(preact@10.29.6):
     resolution: {integrity: sha512-A/08vkaM1FogrCII5PZKCrygxSsc11obExBScm3JF1CryK2uDS3ZXeni7FeKCx1nYdUkj4UcJxzPzc1WliMzZA==}
     peerDependencies:
       preact: ^10.0.0
     dependencies:
-      preact: 10.17.1
+      preact: 10.29.6
     dev: true
 
   /@prefresh/utils@1.2.0:
     resolution: {integrity: sha512-KtC/fZw+oqtwOLUFM9UtiitB0JsVX0zLKNyRTA332sqREqSALIIQQxdUCS1P3xR/jT1e2e8/5rwH6gdcMLEmsQ==}
     dev: true
 
-  /@prefresh/vite@2.4.12(preact@10.17.1)(vite@8.4.4):
+  /@prefresh/vite@2.4.12(preact@10.29.6)(vite@8.4.4):
     resolution: {integrity: sha512-FY1fzXpUjiuosznMV0YM7XAOPZjB5FIdWS0W24+XnlxYkt9hNAwwsiKYn+cuTEoMtD/ZVazS5QVssBr9YhpCQA==}
     peerDependencies:
       preact: ^10.4.0 || ^11.0.0-0
@@ -1258,10 +1258,10 @@ packages:
     dependencies:
       '@babel/core': 7.29.7
       '@prefresh/babel-plugin': 0.5.4(@babel/core@7.29.7)
-      '@prefresh/core': 1.5.2(preact@10.17.1)
+      '@prefresh/core': 1.5.2(preact@10.29.6)
       '@prefresh/utils': 1.2.0
       '@rollup/pluginutils': 4.2.1
-      preact: 10.17.1
+      preact: 10.29.6
       vite: 8.4.4(@types/node@24.13.6)
     transitivePeerDependencies:
       - supports-color
@@ -4981,8 +4981,8 @@ packages:
     engines: {node: '>=20'}
     dev: false
 
-  /preact@10.17.1:
-    resolution: {integrity: sha512-X9BODrvQ4Ekwv9GURm9AKAGaomqXmip7NQTZgY7gcNmr7XE83adOMJvd3N42id1tMFU7ojiynRsYnY6/BRFxLA==}
+  /preact@10.29.6:
+    resolution: {integrity: sha512-/UzLXnc1jrAS2uHi89XsSECqXVHYzV1VUL1L3esxrmPRmDvKFWtmbabE2a4QQ5a3bLgBivubRCEOt4GGmncPBQ==}
 
   /prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
