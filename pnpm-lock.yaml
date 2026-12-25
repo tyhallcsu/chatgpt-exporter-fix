@@ -6,8 +6,8 @@ settings:
 
 dependencies:
   '@zumer/snapdom':
-    specifier: 3.10.2
-    version: 3.10.2
+    specifier: 3.11.0
+    version: 3.11.0
   hast-util-to-html:
     specifier: ^9.0.7
     version: 9.0.7
@@ -58,7 +58,7 @@ dependencies:
     version: 3.2.0
   vite-plugin-monkey:
     specifier: ^8.1.1
-    version: 8.1.1(postcss@8.5.35)(vite@8.4.4)
+    version: 8.1.1(postcss@8.5.35)(vite@8.4.5)
 
 devDependencies:
   '@commitlint/cli':
@@ -75,7 +75,7 @@ devDependencies:
     version: 2.0.2(@eslint-react/eslint-plugin@1.53.1)(@vue/compiler-sfc@3.5.48)(eslint-plugin-react-hooks@4.6.2)(eslint-plugin-react-refresh@0.5.8)(eslint@9.39.5)(typescript@5.9.3)(vitest@5.1.2)
   '@preact/preset-vite':
     specifier: ^2.10.6
-    version: 2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.4)
+    version: 2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.5)
   '@types/katex':
     specifier: ^0.16.8
     version: 0.16.8
@@ -107,17 +107,17 @@ devDependencies:
     specifier: ^0.19.1
     version: 0.19.1
   lint-staged:
-    specifier: ^17.7.0
-    version: 17.7.0
+    specifier: ^17.7.1
+    version: 17.7.1
   typescript:
     specifier: ^5.9.3
     version: 5.9.3
   vite:
-    specifier: ^8.4.2
-    version: 8.4.4(@types/node@26.6.12)
+    specifier: ^8.4.5
+    version: 8.4.5(@types/node@26.6.12)
   vitest:
     specifier: ^5.1.2
-    version: 5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.4)
+    version: 5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.5)
 
 packages:
 
@@ -1206,7 +1206,7 @@ packages:
     engines: {node: ^14.18.0 || >=16.0.0}
     dev: true
 
-  /@preact/preset-vite@2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.4):
+  /@preact/preset-vite@2.10.6(@babel/core@7.29.21)(preact@10.29.6)(vite@8.4.5):
     resolution: {integrity: sha512-ZZ5RIT2ZVXg8UxRA8VZpoT8CdpDG7RFIqOT4bELqNBp85+HKvQBbgmh3gsoW1UOQXx26TLe+ZRNKI7q281Kckw==}
     peerDependencies:
       '@babel/core': 7.x
@@ -1215,14 +1215,14 @@ packages:
       '@babel/core': 7.29.21
       '@babel/plugin-transform-react-jsx': 7.29.7(@babel/core@7.29.21)
       '@babel/plugin-transform-react-jsx-development': 7.29.7(@babel/core@7.29.21)
-      '@prefresh/vite': 2.4.12(preact@10.29.6)(vite@8.4.4)
+      '@prefresh/vite': 2.4.12(preact@10.29.6)(vite@8.4.5)
       '@rollup/pluginutils': 5.4.0
       babel-plugin-transform-hook-names: 1.0.2(@babel/core@7.29.21)
       debug: 4.4.3
       magic-string: 0.30.21
       picocolors: 1.1.1
-      vite: 8.4.4(@types/node@26.6.12)
-      vite-prerender-plugin: 0.5.13(vite@8.4.4)
+      vite: 8.4.5(@types/node@26.6.12)
+      vite-prerender-plugin: 0.5.13(vite@8.4.5)
       zimmerframe: 1.1.5
     transitivePeerDependencies:
       - preact
@@ -1250,7 +1250,7 @@ packages:
     resolution: {integrity: sha512-KtC/fZw+oqtwOLUFM9UtiitB0JsVX0zLKNyRTA332sqREqSALIIQQxdUCS1P3xR/jT1e2e8/5rwH6gdcMLEmsQ==}
     dev: true
 
-  /@prefresh/vite@2.4.12(preact@10.29.6)(vite@8.4.4):
+  /@prefresh/vite@2.4.12(preact@10.29.6)(vite@8.4.5):
     resolution: {integrity: sha512-FY1fzXpUjiuosznMV0YM7XAOPZjB5FIdWS0W24+XnlxYkt9hNAwwsiKYn+cuTEoMtD/ZVazS5QVssBr9YhpCQA==}
     peerDependencies:
       preact: ^10.4.0 || ^11.0.0-0
@@ -1262,7 +1262,7 @@ packages:
       '@prefresh/utils': 1.2.0
       '@rollup/pluginutils': 4.2.1
       preact: 10.29.6
-      vite: 8.4.4(@types/node@26.6.12)
+      vite: 8.4.5(@types/node@26.6.12)
     transitivePeerDependencies:
       - supports-color
     dev: true
@@ -1396,8 +1396,8 @@ packages:
     requiresBuild: true
     optional: true
 
-  /@rolldown/pluginutils@1.1.1:
-    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+  /@rolldown/pluginutils@1.1.2:
+    resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
   /@rollup/pluginutils@4.2.1:
     resolution: {integrity: sha512-iKnFXr7NkdZAIHiIWE+BX5ULi/ucVFYWD6TbAV+rZctiRTY2PL6tsIKhoIOaoskiWAkgu+VsbXgUVDNLHf+InQ==}
@@ -2091,12 +2091,12 @@ packages:
       '@typescript-eslint/utils': 8.70.1(eslint@9.39.5)(typescript@5.9.3)
       eslint: 9.39.5
       typescript: 5.9.3
-      vitest: 5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.4)
+      vitest: 5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.5)
     transitivePeerDependencies:
       - supports-color
     dev: true
 
-  /@vitest/mocker@5.1.2(vite@8.4.4):
+  /@vitest/mocker@5.1.2(vite@8.4.5):
     resolution: {integrity: sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
@@ -2111,7 +2111,7 @@ packages:
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
-      vite: 8.4.4(@types/node@26.6.12)
+      vite: 8.4.5(@types/node@26.6.12)
     dev: true
 
   /@vitest/spy@5.1.2:
@@ -2160,8 +2160,8 @@ packages:
     resolution: {integrity: sha512-ikUHOOKXU+tw2kbPWqEh++rIOXac/ruO7RCEn+iQV0QrtwZUTdBrfmx+i54QyNXLMx5FKxtXcX8jJolwA1WVgw==}
     dev: true
 
-  /@zumer/snapdom@3.10.2:
-    resolution: {integrity: sha512-JenuzlasOVrzGPuhwJETZSA55AlcKTJOADKfH753mWAQpp5ObLcJcAut3RDB60XJdetQ2FRoTNiwjMWSEyUEFg==}
+  /@zumer/snapdom@3.11.0:
+    resolution: {integrity: sha512-bB7eaG15KSAh5fanmUvwHIAedxJKIRol1AbnNzecoJpUKD1j9pZGqwBS3w4+BMGh7z4iv1kEFxLpWRwuVBFw1A==}
     dev: false
 
   /acorn-jsx@5.3.2(acorn@8.10.0):
@@ -2331,9 +2331,9 @@ packages:
     dependencies:
       baseline-browser-mapping: 2.11.46
       caniuse-lite: 1.0.30001835
-      electron-to-chromium: 1.5.514
-      node-releases: 2.0.70
-      update-browserslist-db: 1.4.0(browserslist@4.30.0)
+      electron-to-chromium: 1.5.515
+      node-releases: 2.0.71
+      update-browserslist-db: 1.4.1(browserslist@4.30.0)
     dev: true
 
   /buffer-image-size@0.6.4:
@@ -2707,8 +2707,8 @@ packages:
     resolution: {integrity: sha512-7EeFW9OLf1NN9NKQP9xdOE/XKqjxv7JDPP6AEAkHli11+Fae1OaLoNuAf13hQv1PPNtuES0pLQSPk2+fS3s8ww==}
     dev: true
 
-  /electron-to-chromium@1.5.514:
-    resolution: {integrity: sha512-RXFaN3odEsS5dAlmZ2k3HJ506RnVpTNBDobgViNgEQ5oz2OFAgOvB1DNgbdz/uff65MD5ngGKF8s3m3anj9uSw==}
+  /electron-to-chromium@1.5.515:
+    resolution: {integrity: sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==}
     dev: true
 
   /emoji-regex@10.3.0:
@@ -4133,14 +4133,14 @@ packages:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
     dev: true
 
-  /lint-staged@17.7.0:
-    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
+  /lint-staged@17.7.1:
+    resolution: {integrity: sha512-JdwpDBcnWeHQY1XLVQVErxcpt5ty2s0u4gAEQ36n8GuJIa32R6w9FDg6uRJlPHt9jPigKHpM/TQkpWqkTvxj5Q==}
     engines: {node: '>=22.22.1'}
     hasBin: true
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
-      tinyexec: 1.4.0
+      tinyexec: 1.6.0
     optionalDependencies:
       yaml: 2.9.1
     dev: true
@@ -4751,8 +4751,8 @@ packages:
     engines: {node: '>=18'}
     dev: true
 
-  /node-releases@2.0.70:
-    resolution: {integrity: sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGrMDENgjy72T2S6XhtnSjry0wbQhi7h/CR5BuR5Q4gN7zURnq9BEWIA==}
+  /node-releases@2.0.71:
+    resolution: {integrity: sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==}
     engines: {node: '>=18'}
     dev: true
 
@@ -5119,7 +5119,7 @@ packages:
     hasBin: true
     dependencies:
       '@oxc-project/types': 0.163.0
-      '@rolldown/pluginutils': 1.1.1
+      '@rolldown/pluginutils': 1.1.2
     optionalDependencies:
       '@rolldown/binding-android-arm-eabi': 1.5.1
       '@rolldown/binding-android-arm64': 1.5.1
@@ -5457,6 +5457,11 @@ packages:
     engines: {node: '>=18'}
     dev: true
 
+  /tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
+    engines: {node: '>=18'}
+    dev: true
+
   /tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
@@ -5624,8 +5629,8 @@ packages:
       picocolors: 1.1.1
     dev: true
 
-  /update-browserslist-db@1.4.0(browserslist@4.30.0):
-    resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
+  /update-browserslist-db@1.4.1(browserslist@4.30.0):
+    resolution: {integrity: sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==}
     hasBin: true
     peerDependencies:
       browserslist: '>= 4.21.0'
@@ -5675,7 +5680,7 @@ packages:
       vfile-message: 4.0.4
     dev: false
 
-  /vite-plugin-monkey@8.1.1(postcss@8.5.35)(vite@8.4.4):
+  /vite-plugin-monkey@8.1.1(postcss@8.5.35)(vite@8.4.5):
     resolution: {integrity: sha512-9mX7eTHzkCnVV5+TTW4/Xt5gKol/3g5ilJXUJd6iiCwJz4tmWUB+Qfk3YUL+b5ZGDfult2ScbxFuPkrm/NUXIg==}
     peerDependencies:
       vite: ^8.0.0
@@ -5694,12 +5699,12 @@ packages:
       postcss-url: 10.1.4(postcss@8.5.35)
       rollup: 4.63.4
       systemjs: 6.15.1
-      vite: 8.4.4(@types/node@26.6.12)
+      vite: 8.4.5(@types/node@26.6.12)
     transitivePeerDependencies:
       - postcss
     dev: false
 
-  /vite-prerender-plugin@0.5.13(vite@8.4.4):
+  /vite-prerender-plugin@0.5.13(vite@8.4.5):
     resolution: {integrity: sha512-IKSpYkzDBsKAxa05naRbj7GvNVMSdww/Z/E89oO3xndz+gWnOBOKOAbEXv7qDhktY/j3vHgJmoV1pPzqU2tx9g==}
     peerDependencies:
       vite: 5.x || 6.x || 7.x || 8.x
@@ -5710,11 +5715,11 @@ packages:
       simple-code-frame: 1.3.0
       source-map: 0.7.4
       stack-trace: 1.0.0-pre2
-      vite: 8.4.4(@types/node@26.6.12)
+      vite: 8.4.5(@types/node@26.6.12)
     dev: true
 
-  /vite@8.4.4(@types/node@26.6.12):
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  /vite@8.4.5(@types/node@26.6.12):
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -5766,7 +5771,7 @@ packages:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  /vitest@5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.4):
+  /vitest@5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@8.4.5):
     resolution: {integrity: sha512-VIa2wXV208WraXUbzH+dQUrGcFpPuaiRA8HlhXS8R6/sy9cynw6OMqGj8fmAlH1hot7huTCtWUE14+FdXU3eLw==}
     engines: {node: ^22.12.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
@@ -5809,7 +5814,7 @@ packages:
     dependencies:
       '@types/chai': 5.2.3
       '@types/node': 26.6.12
-      '@vitest/mocker': 5.1.2(vite@8.4.4)
+      '@vitest/mocker': 5.1.2(vite@8.4.5)
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -5821,7 +5826,7 @@ packages:
       tinybench: 6.2.5
       tinyexec: 1.4.0
       tinyglobby: 0.2.17
-      vite: 8.4.4(@types/node@26.6.12)
+      vite: 8.4.5(@types/node@26.6.12)
       why-is-node-running: 3.2.1
     transitivePeerDependencies:
       - msw
