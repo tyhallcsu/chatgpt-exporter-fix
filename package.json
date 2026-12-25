@@ -30,7 +30,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@zumer/snapdom": "3.10.2",
+    "@zumer/snapdom": "3.11.0",
     "hast-util-to-html": "^9.0.7",
     "jszip": "3.10.2",
     "mdast": "^3.0.0",
@@ -65,10 +65,10 @@
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
     "katex": "^0.19.1",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "react": "^19.3.1",
     "typescript": "^5.9.3",
-    "vite": "^8.4.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "lint-staged": {
