@@ -1,1 +1,5 @@
-pnpm exec lint-staged
+# Use the pnpm version pinned in package.json `packageManager` (same as
+# scripts/ci_local.sh and CI), so a different global pnpm does not fail the
+# hook on a version check. Override with PNPM="pnpm".
+pm_version="$(node -p 'require("./package.json").packageManager.split("@")[1]')"
+${PNPM:-npx --yes pnpm@${pm_version}} exec lint-staged
