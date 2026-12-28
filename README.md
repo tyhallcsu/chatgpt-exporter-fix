@@ -18,6 +18,15 @@ This fork used to carry its own repairs — navigation, conversation detection, 
 
 ### Desktop installer
 
+**Verify a single installer.** Save the installer and `SHA256SUMS.txt` from the same release into one folder. Open a terminal there. These examples use the 2.36.3 packages. Substitute the exact filename you downloaded.
+
+| Platform | Calculate the SHA-256 digest |
+|---|---|
+| macOS | `shasum -a 256 ChatGPT-Exporter-2.36.3-macos-universal.dmg` |
+| Windows PowerShell | `Get-FileHash -Algorithm SHA256 .\ChatGPT-Exporter-Setup-2.36.3-windows-x64.exe` |
+
+Compare the entire digest with the line for that filename. Stop if it differs. The portable executable and the installer have different digests. A match checks file integrity and does not establish the publisher’s identity.
+
 Windows and macOS builds are on the [**Releases page**](https://github.com/tyhallcsu/chatgpt-exporter-fix/releases/latest).
 
 | You have | Download |
