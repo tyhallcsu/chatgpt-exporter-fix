@@ -8,6 +8,12 @@ changes.
 **Next action:** none required for the product. Watch upstream releases; when a
 newer userscript release lands, repeat the sync and cut the next `desktop-v*` tag.
 
+## 2026-12-29: fleet reconcile and client-context refresh
+
+- PR #55 merged (d01bde4, 2026-12-26): the husky `pre-push`, `pre-commit` and `commit-msg` hooks now run the pnpm version pinned in `package.json` `packageManager` through `npx` (override with `PNPM="pnpm"`), the same way `scripts/ci_local.sh` does. They used to call the global pnpm and stopped on `ERR_PNPM_BAD_PM_VERSION` when it differed from the pin.
+- The branch `deps/w34-lockfile-security` is preserved on `origin` as `preserve/deps/w34-lockfile-security` (c87c3b7).
+- Left: `progress.json` `zero_delta_proof.empty_diff_paths` still lists `.husky/` as identical to upstream, which is no longer true after #55. The product delta is unchanged (hooks are not product code). The hash, test counts and `local_checks` in this file and `progress.json` are still as of 2026-09-28, and the 2026-12-04 note about re-running Reproduce still stands.
+
 ## 2026-12-04 reconcile refresh
 
 - `master` is at b66ca26. Since the 2026-09-28 sync to upstream v2.36.3 only dependency PRs landed: #18 patch/minor security bumps, #15 happy-dom 21.0.4, #16 katex 0.18.2; #17 (vite 8.3.3) was closed unmerged. The product delta stays zero only if `pnpm build` still reproduces `dist/chatgpt.user.js` with the SHA-256 recorded under Artifacts. That was not re-run in this docs-only refresh, so the hash and test counts below are as of 2026-09-28.
