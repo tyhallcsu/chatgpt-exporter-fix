@@ -30,7 +30,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@zumer/snapdom": "3.11.0",
+    "@zumer/snapdom": "3.12.0",
     "hast-util-to-html": "^9.0.7",
     "jszip": "3.10.2",
     "mdast": "^3.0.0",
@@ -64,11 +64,11 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "happy-dom": "^21.0.4",
     "husky": "^9.1.7",
-    "katex": "^0.19.1",
+    "katex": "^0.19.5",
     "lint-staged": "^17.7.1",
     "react": "^19.3.1",
     "typescript": "^5.9.3",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "//pnpm.overrides": "Security pins for dev-only transitive deps with no fix in the range their parent allows. node-html-parser 6 (via @preact/preset-vite > vite-prerender-plugin; prerender is disabled here) pins css-select ^5, which brings css-what 6 (GHSA-4x64-245j-54h4, fixed 8.1.0) and domutils 3 (fixed 4.1.0). eslint-plugin-perfectionist 3 (via @antfu/eslint-config; no perfectionist rules are enabled) pins minimatch ^9 (fixed 11.0.8). Drop each entry once its parent allows the patched major.",
